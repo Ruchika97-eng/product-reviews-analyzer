@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "bloop-website"
+  },
+  "targets": {
+    "bloop-website": {
+      "hosting": {
+        "app": [
+          "product-reviews-analyzer"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
