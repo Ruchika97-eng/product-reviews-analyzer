@@ -1,12 +1,12 @@
 {
   "projects": {
-    "default": "bloop-website"
+    "default": "ruchika-projects"
   },
   "targets": {
-    "bloop-website": {
+    "ruchika-projects": {
       "hosting": {
         "app": [
-          "product-reviews-analyzer"
+          "ruchika-projects"
         ]
       }
     }

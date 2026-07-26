@@ -183,6 +183,7 @@ function FeatureCard({ feature, index }) {
 
 function AnalyzerPage() {
   const [productName, setProductName] = useState('')
+  const [productDescription, setProductDescription] = useState('')
   const [apiKey, setApiKey] = useState('')
   const [selectedFile, setSelectedFile] = useState(null)
   const [reviewCount, setReviewCount] = useState(0)
@@ -301,6 +302,7 @@ function AnalyzerPage() {
         body: JSON.stringify({
           apiKey: apiKey.trim(),
           productName: productName.trim(),
+          productDescription: productDescription.trim(),
           reviews,
         }),
       })
@@ -478,6 +480,16 @@ function AnalyzerPage() {
                   onChange={(event) => setProductName(event.target.value)}
                   placeholder="Example: Acme Checkout"
                   type="text"
+                />
+              </label>
+
+              <label>
+                Product description (optional)
+                <textarea
+                  value={productDescription}
+                  onChange={(event) => setProductDescription(event.target.value)}
+                  placeholder="Describe your product to help generate better analysis results. Include key features, target audience, or any specific context."
+                  rows={3}
                 />
               </label>
 

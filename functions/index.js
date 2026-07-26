@@ -1,6 +1,6 @@
 import { onRequest } from 'firebase-functions/v2/https'
 
-const DEFAULT_MODELS = ['gemini-2.5-flash', 'gemini-1.5-flash']
+const DEFAULT_MODELS = ['gemini-3.5-flash', 'gemini-2.5-flash']
 
 function buildPrompt(productName, reviews) {
   const title = productName?.trim() ? productName.trim() : 'the product'

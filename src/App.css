@@ -9,22 +9,11 @@
   z-index: 0;
   pointer-events: none;
   overflow: hidden;
-  background: #f4f4f5;
+  background: linear-gradient(135deg, #fcf2e7 0%, #f5e6d4 100%);
 }
 
 .bg-animation-static {
-  background: #f4f4f5;
-}
-
-.vanta-root {
-  min-height: 100vh;
-  width: 100%;
-}
-
-.vanta-root canvas {
-  display: block;
-  /* Net at 70% opacity (reduced by 30% from full) */
-  opacity: 0.7;
+  background: #fcf2e7;
 }
 
 .top-nav {
@@ -268,8 +257,9 @@
 
 .input-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 0.9rem;
+  align-items: start;
 }
 
 label {
@@ -279,7 +269,8 @@ label {
   color: #0f172a;
 }
 
-input {
+input, textarea {
+  width: 100%;
   border: 1px solid #cbd5e1;
   border-radius: 10px;
   padding: 0.68rem 0.78rem;
@@ -287,7 +278,12 @@ input {
   background: #ffffff;
 }
 
-input:focus {
+textarea {
+  min-height: 112px;
+  resize: vertical;
+}
+
+input:focus, textarea:focus {
   outline: 2px solid #bfdbfe;
   border-color: #3b82f6;
 }

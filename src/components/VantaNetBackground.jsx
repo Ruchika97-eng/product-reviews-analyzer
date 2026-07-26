@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import * as THREE from 'three'
 
-/** Canvas clear color — keep aligned with `.bg-animation` in App.css (`#f4f4f5`). */
-const NET_BACKGROUND_COLOR = 0xf4f4f5
+/** Canvas clear color — cream background for a softer professional tone. */
+const NET_BACKGROUND_COLOR = 0xfcf2e7
 
-/** Lines + node spheres — dark gray (`#3f3f46`). */
-const NET_ACCENT_COLOR = 0x3f3f46
+/** Lines + node spheres — warm beige accent. */
+const NET_ACCENT_COLOR = 0xd2b59b
 
 /**
  * Vanta 0.5.x expects older Three.js enum names on the object passed in.
@@ -63,19 +63,20 @@ export function VantaNetBackground() {
           el: elRef.current,
           THREE: three,
           forceAnimate: true,
-          mouseControls: true,
-          touchControls: true,
+          mouseControls: false,
+          touchControls: false,
           gyroControls: false,
           minHeight: 200,
           minWidth: 200,
           scale: 1,
-          scaleMobile: 0.85,
+          scaleMobile: 1,
           backgroundColor: NET_BACKGROUND_COLOR,
           color: NET_ACCENT_COLOR,
-          points: 10,
-          maxDistance: 22,
-          spacing: 16,
-          showDots: true,
+          points: 8,
+          maxDistance: 18,
+          spacing: 24,
+          showDots: false,
+          opacity: 0.65,
         })
         instanceRef.current = instance
       } catch (err) {
